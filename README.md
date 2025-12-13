@@ -45,13 +45,4 @@
 
 ---
 
-## 🏗️ System Architecture
 
-```text
-Frontend (React + Tailwind + MUI)
-        ↓
-Backend APIs (FastAPI | Flask)
-        ↓
-ML Inference Layer (Scikit-learn | TensorFlow)
-        ↓
-Visualization (Plotly | Chart.js)
