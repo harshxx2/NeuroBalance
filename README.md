@@ -1,64 +1,47 @@
-<!-- ===================== HERO SECTION ===================== -->
-
+<!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:7F00FF&height=230&section=header&text=NeuroBalance&fontSize=60&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=800&lines=NeuroBalance+%F0%9F%A7%A0;AI-Powered+Burnout+Risk+Assessment;Data-Driven+Mental+Wellness+Platform" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=900&lines=AI-Powered+Burnout+Risk+Assessment;92%25+Accurate+ML+Predictions;Mental+Wellness+Analytics+Platform;AI+%2B+Psychology+%2B+Data+Science" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Accuracy-92%25-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI-ML%20%7C%20Analytics-ff69b4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Machine%20Learning-blueviolet?style=for-the-badge&logo=python" />
+  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/Backend-FastAPI%20%7C%20Flask-009688?style=for-the-badge&logo=fastapi" />
+  <img src="https://img.shields.io/badge/MLOps-Docker-2496ED?style=for-the-badge&logo=docker" />
 </p>
 
 ---
 
-## 🧠 What is NeuroBalance?
+## 🌟 About NeuroBalance
 
-**NeuroBalance** is an **AI-powered mental wellness and burnout risk assessment platform** built using the **Maslach Burnout Inventory (MBI)** framework and a **custom machine learning pipeline**.
+**NeuroBalance** is an **AI-powered burnout risk assessment and mental wellness analytics platform** that combines the **Maslach Burnout Inventory (MBI)** framework with a **custom machine learning pipeline** to deliver:
 
-🎯 It helps users:
-- Detect burnout **before it becomes critical**
-- Track mental wellness over time
-- Receive **personalized, explainable recommendations**
-- Visualize wellness data through rich analytics dashboards
+- 🔍 **92% accurate burnout risk prediction**
+- 📊 Interactive analytical dashboards
+- 🎯 Personalized, transparent recommendations
+- 📈 Long-term wellness trend tracking
 
-> Designed to be **scientifically grounded**, **technically robust**, and **human-centric**.
-
----
-
-## ✨ Key Features
-
-🚀 **Burnout Risk Prediction**
-- Ensemble ML models (MBI-aligned features)
-- 92% validation accuracy
-- Stable across diverse user profiles
-
-📊 **Advanced Analytics Dashboard**
-- Risk distribution
-- Historical & MoM trends
-- User-level insights
-
-🧩 **Personalized Recommendations**
-- Deterministic, rule-based engine
-- Transparent & explainable
-- Context-aware wellbeing guidance
-
-🎨 **Modern UX**
-- Multi-step assessment flow
-- Clean, responsive UI
-- Accessibility-first design
+> Built with a strong focus on **scientific validity**, **ethical AI**, and **real-world usability**.
 
 ---
 
-## 🖼️ Product Demo (GIF)
+## 🧠 Core Features
 
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWxvN2c5bWl4dDR1b2Fmb3g4M3c3NGg2dW01YjFqZ3h4Z2JwZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/26tn33aiTi1jkl6H6/giphy.gif" width="700"/>
-</p>
+✨ **AI-Based Burnout Prediction**  
+- Ensemble ML models trained on MBI-aligned features  
+- Stable accuracy across diverse user profiles  
+
+✨ **Personalized Recommendations Engine**  
+- Rule-based + wellbeing APIs  
+- Fully deterministic & explainable  
+
+✨ **Advanced Analytics Dashboard**  
+- Risk distribution & historical trends  
+- Month-over-month burnout insights  
+
+✨ **Modern UX/UI**  
+- Multi-step assessments  
+- Responsive wellness dashboards  
 
 ---
 
@@ -67,8 +50,8 @@
 ```text
 Frontend (React + Tailwind + MUI)
         ↓
-API Layer (FastAPI | Flask)
+Backend APIs (FastAPI | Flask)
         ↓
-ML Inference Engine (Scikit-learn | TensorFlow)
+ML Inference Layer (Scikit-learn | TensorFlow)
         ↓
-Analytics & Visualization (Plotly | Chart.js)
+Visualization (Plotly | Chart.js)
