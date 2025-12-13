@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/AI-Machine%20Learning-blueviolet?style=for-the-badge&logo=python" />
   <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react" />
   <img src="https://img.shields.io/badge/Backend-FastAPI%20%7C%20Flask-009688?style=for-the-badge&logo=fastapi" />
-  <img src="https://img.shields.io/badge/MLOps-Docker-2496ED?style=for-the-badge&logo=docker" />
+
 </p>
 
 ---
@@ -44,5 +44,6 @@
 - Responsive wellness dashboards  
 
 ---
+
 
 
